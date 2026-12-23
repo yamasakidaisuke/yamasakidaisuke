@@ -174,7 +174,6 @@ PLpgSQL     ▏░░░░░░░░░░░░░░░░░░░░░  
 | **[ai-prompt-playbook](https://github.com/yamasakidaisuke/ai-prompt-playbook)** | AI指示ワード200個を効果順に高速ブラウズ／コピーするSPA | ![React](https://img.shields.io/badge/-React-0d1117?style=flat-square&logo=react&logoColor=61DAFB) ![TS](https://img.shields.io/badge/-TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/-Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF) |
 | **[Anger-Log](https://github.com/yamasakidaisuke/Anger-Log)** | 身体・感情・知性を記録するセルフケアアプリ（自分用に作った） | ![React](https://img.shields.io/badge/-React_19-0d1117?style=flat-square&logo=react&logoColor=61DAFB) ![Supabase](https://img.shields.io/badge/-Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3FCF8E) ![SWR](https://img.shields.io/badge/-SWR-0d1117?style=flat-square&logo=vercel&logoColor=ffffff) |
 | **[vp-vetgame-sprint](https://github.com/yamasakidaisuke/vp-vetgame-sprint)** | 獣医学生向け教育ゲーム基盤・スマホファースト／60FPS | ![React](https://img.shields.io/badge/-React-0d1117?style=flat-square&logo=react&logoColor=61DAFB) ![TS](https://img.shields.io/badge/-TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6) |
-| **[user-read-management](https://github.com/yamasakidaisuke/user-read-management)** | 動物病院向けWP：職種別ロール＋bbPress権限＋CSV出力 | ![WordPress](https://img.shields.io/badge/-WordPress-0d1117?style=flat-square&logo=wordpress&logoColor=ffffff) ![PHP](https://img.shields.io/badge/-PHP-0d1117?style=flat-square&logo=php&logoColor=777BB4) |
 
 <br/>
 
